@@ -2,7 +2,11 @@ asset pipeline - файлопровод
 
 assets - ресурсы
 
+associations - связи/ассоциации
+
 directory - директория
+
+dumped by - выгруженный в
 
 environment - окружение/среда
 
@@ -11,6 +15,8 @@ environment - окружение/среда
 feed readers - агрегаторы новостей
 
 Fingerprint - метка
+
+generates - создает
 
 helper:
 * если есть вспомогательный класс/модуль (хелпер), и в нем есть используемый метод - это метод хелпера.
@@ -21,5 +27,7 @@ layout - макет
 log - лог
 
 response - отклик
+
+scope - пространство имен
 
 source - источник
