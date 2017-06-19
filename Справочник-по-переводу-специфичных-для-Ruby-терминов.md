@@ -26,6 +26,8 @@ layout - макет
 
 log - лог
 
+mixing erb - вкрапление erb
+
 response - отклик
 
 scope - пространство имен
