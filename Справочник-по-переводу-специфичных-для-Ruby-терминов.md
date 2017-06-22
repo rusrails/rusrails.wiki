@@ -40,4 +40,6 @@ response - отклик
 
 scope - пространство имен
 
+section - секция
+
 source - источник
