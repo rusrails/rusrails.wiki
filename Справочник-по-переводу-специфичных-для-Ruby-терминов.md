@@ -4,6 +4,8 @@ assets - ресурсы
 
 associations - связи/ассоциации
 
+chunks - кусочки
+
 directory - директория
 
 dumped by - выгруженный в
