@@ -6,6 +6,8 @@ associations - связи/ассоциации
 
 chunks - кусочки
 
+details - часть разметки
+
 directory - директория
 
 dumped by - выгруженный в
