@@ -32,6 +32,8 @@ layout - макет
 
 log - лог
 
+markup - разметка
+
 mixing erb - вкрапление erb
 
 nested - вложенный
