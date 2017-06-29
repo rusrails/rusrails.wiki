@@ -44,4 +44,6 @@ scope - пространство имен
 
 section - секция
 
+signature - сигнатура
+
 source - источник
