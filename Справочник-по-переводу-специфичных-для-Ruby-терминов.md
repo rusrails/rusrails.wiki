@@ -30,6 +30,8 @@ hook - хук
 
 inline - встроенный
 
+input control - элемента управления input
+
 layout - макет
 
 log - лог
