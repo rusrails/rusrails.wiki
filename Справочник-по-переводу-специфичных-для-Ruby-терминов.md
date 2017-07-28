@@ -44,9 +44,9 @@ nested - вложенный
 
 response - отклик
 
-the router - роутер
+router - роутер
 
-the route - маршрут
+route - маршрут
 
 scope - пространство имен
 
