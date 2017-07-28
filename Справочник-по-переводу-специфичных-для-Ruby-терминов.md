@@ -48,6 +48,8 @@ router - роутер
 
 route - маршрут
 
+routing - маршрутный
+
 scope - пространство имен
 
 section - секция
