@@ -40,6 +40,8 @@ markup - разметка
 
 mixing erb - вкрапление erb
 
+namespace - пространство имен
+
 nested - вложенный
 
 response - отклик
@@ -50,7 +52,7 @@ route - маршрут
 
 routing - маршрутный / роутинг
 
-scope - пространство имен
+scope - область видимости
 
 section - секция
 
