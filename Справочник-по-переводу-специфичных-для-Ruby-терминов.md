@@ -4,6 +4,8 @@ assets - ресурсы
 
 associations - связи/ассоциации
 
+built-in - встроенный
+
 chunks - кусочки
 
 details - часть разметки
