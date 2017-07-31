@@ -42,7 +42,8 @@ markup - разметка
 
 mixing erb - вкрапление erb
 
-namespace - пространство имен
+namespace/scope - пространство имен
+(Если в одном тексте встречается и namespace, и scope, то scope - это область видимости)
 
 nested - вложенный
 
@@ -53,8 +54,6 @@ router - роутер
 route - маршрут
 
 routing - маршрутный / роутинг
-
-scope - область видимости
 
 section - секция
 
