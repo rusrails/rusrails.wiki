@@ -2,6 +2,8 @@ asset pipeline - файлопровод
 
 assets - ресурсы
 
+assignment - присваивание
+
 associations - связи/ассоциации
 
 built-in - встроенный
