@@ -1,6 +1,6 @@
 asset pipeline - файлопровод
 
-assets - ресурсы
+asset - ассет
 
 assignment - присваивание
 
@@ -10,6 +10,8 @@ built-in - встроенный
 
 chunks - кусочки
 
+create - создавать
+
 details - часть разметки
 
 directory - директория
@@ -17,6 +19,8 @@ directory - директория
 dumped by - выгруженный в
 
 environment - окружение/среда
+
+generate - генерировать
 
 (JSON) feed - (JSON) [новостная] лента.
 
@@ -34,6 +38,8 @@ inline - встроенный
 
 input control - элемента управления input
 
+job - задание
+
 layout - макет
 
 log - лог
@@ -46,6 +52,8 @@ namespace/scope - пространство имен
 (Если в одном тексте встречается и namespace, и scope, то scope - это область видимости)
 
 nested - вложенный
+
+resource - ресурс
 
 response - отклик
 
@@ -60,3 +68,5 @@ section - секция
 signature - сигнатура
 
 source - источник
+
+task - задача
