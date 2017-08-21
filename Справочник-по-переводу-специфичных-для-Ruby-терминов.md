@@ -20,6 +20,8 @@ dumped by - выгруженный в
 
 environment - окружение/среда
 
+evaluate - вычислять
+
 generate - генерировать
 
 (JSON) feed - (JSON) [новостная] лента.
