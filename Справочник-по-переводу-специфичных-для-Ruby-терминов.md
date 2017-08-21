@@ -6,6 +6,8 @@ assignment - присваивание
 
 associations - связи/ассоциации
 
+builder - билдер
+
 built-in - встроенный
 
 chunks - кусочки
