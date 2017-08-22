@@ -71,7 +71,7 @@ routing - маршрутный / роутинг
 
 run - запускает
 
-section - секция
+section - раздел
 
 signature - сигнатура
 
