@@ -38,6 +38,8 @@ helper:
 
 hook - хук
 
+in place - модифицируя на месте
+
 inline - встроенный
 
 input control - элемента управления input
