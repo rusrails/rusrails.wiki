@@ -40,6 +40,8 @@ hook - хук
 
 in place - модифицируя на месте
 
+in place of - вместо
+
 inline - встроенный
 
 input control - элемента управления input
