@@ -82,3 +82,7 @@ signature - сигнатура
 source - источник
 
 task - задача
+
+test case - тестовый случай
+
+test suite - тестовый набор
