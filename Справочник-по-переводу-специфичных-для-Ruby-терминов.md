@@ -14,6 +14,8 @@ chunks - кусочки
 
 create - создавать
 
+date bits - единицы измерения даты
+
 details - часть разметки
 
 directory - директория
