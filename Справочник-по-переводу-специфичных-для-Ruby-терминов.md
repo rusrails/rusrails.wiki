@@ -65,6 +65,8 @@ namespace/scope - пространство имен
 
 nested - вложенный
 
+range - интервал
+
 resource - ресурс
 
 response - отклик
