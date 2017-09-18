@@ -6,6 +6,8 @@ assignment - присваивание
 
 associations - связи/ассоциации
 
+boot - загружать
+
 builder - билдер
 
 built-in - встроенный
