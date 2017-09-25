@@ -16,6 +16,8 @@ chunks - кусочки
 
 create - создавать
 
+custom - собственный (но: custom handling - ручное управление)
+
 date bits - единицы измерения даты
 
 details - часть разметки
