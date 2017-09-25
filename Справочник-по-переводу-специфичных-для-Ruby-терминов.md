@@ -71,6 +71,8 @@ namespace/scope - пространство имен
 
 nested - вложенный
 
+predicate - предикат
+
 qualified name - ограниченное имя
 
 range - интервал
