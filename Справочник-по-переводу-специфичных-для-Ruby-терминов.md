@@ -32,6 +32,8 @@ evaluate - выполнять
 
 generate - генерировать
 
+guide - руководство
+
 (JSON) feed - (JSON) [новостная] лента.
 
 feed readers - агрегаторы новостей
