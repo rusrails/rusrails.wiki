@@ -28,7 +28,7 @@ dumped by - выгруженный в
 
 environment - окружение/среда
 
-evaluate - выполнять
+eval / evaluate - вычислять
 
 generate - генерировать
 
