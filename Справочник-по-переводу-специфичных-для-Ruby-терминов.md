@@ -22,6 +22,8 @@ date bits - единицы измерения даты
 
 details - часть разметки
 
+digest - хэш-функция
+
 directory - директория
 
 dumped by - выгруженный в
