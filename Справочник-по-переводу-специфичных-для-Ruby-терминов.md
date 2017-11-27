@@ -70,6 +70,8 @@ load - загружает
 
 log - лог
 
+long-running - долговременный
+
 markup - разметка
 
 mixing erb - вкрапление erb
