@@ -81,6 +81,8 @@ namespace/scope - пространство имен
 
 nested - вложенный
 
+occur - происходить
+
 predicate - предикат
 
 pull request - пул-реквест
