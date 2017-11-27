@@ -1,3 +1,5 @@
+acquire - приобретать
+
 asset pipeline - файлопровод
 
 asset - ассет
