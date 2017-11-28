@@ -1,5 +1,7 @@
 acquire - приобретать
 
+all-cache - кэширующий
+
 asset pipeline - файлопровод
 
 asset - ассет
