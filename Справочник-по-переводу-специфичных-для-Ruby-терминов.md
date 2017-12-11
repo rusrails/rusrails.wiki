@@ -32,6 +32,8 @@ directory - директория
 
 dumped by - выгруженный в
 
+enclosing (view) - внешняя (вьюха)
+
 environment - окружение/среда
 
 eval / evaluate - вычислять
