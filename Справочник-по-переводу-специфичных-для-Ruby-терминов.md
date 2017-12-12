@@ -121,4 +121,6 @@ test case - тестовый случай
 
 test suite - тестовый набор
 
+volatile - волатильный
+
 written signed - переписываемые подписанные
