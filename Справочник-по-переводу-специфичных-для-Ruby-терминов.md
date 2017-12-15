@@ -95,6 +95,8 @@ qualified name - ограниченное имя
 
 range - интервал
 
+relationship - отношение
+
 resource - ресурс
 
 response - отклик
