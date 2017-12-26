@@ -10,6 +10,8 @@ assignment - присваивание
 
 associations - связи/ассоциации
 
+attachment - прикрепленный файл
+
 boot - загружать
 
 builder - билдер
