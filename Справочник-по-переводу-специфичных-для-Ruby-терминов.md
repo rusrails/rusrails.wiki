@@ -54,6 +54,8 @@ feed readers - агрегаторы новостей
 
 fingerprint - метка
 
+(full) domain model - модель предметной области
+
 fully qualified name - полностью ограниченное имя
 
 helper:
