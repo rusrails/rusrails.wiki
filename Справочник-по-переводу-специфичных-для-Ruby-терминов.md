@@ -78,6 +78,8 @@ log - лог
 
 long-running - долговременный
 
+mapping - сопоставление
+
 markup - разметка
 
 mixing erb - вкрапление erb
