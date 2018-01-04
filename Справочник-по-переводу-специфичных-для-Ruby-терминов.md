@@ -32,6 +32,8 @@ digest - хэш-функция
 
 directory - директория
 
+dispatch - направлять
+
 dumped by - выгруженный в
 
 enclosing (view) - внешняя (вьюха)
@@ -123,6 +125,8 @@ section - раздел (если речь идет о разделе руков�
 
 service - сервис
 
+shared - общий
+
 signature - сигнатура
 
 source - источник
@@ -132,6 +136,8 @@ task - задача
 test case - тестовый случай
 
 test suite - тестовый набор
+
+third-party - сторонний
 
 volatile - волатильный
 
