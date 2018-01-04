@@ -42,6 +42,8 @@ eval / evaluate - вычислять
 
 execute - выполнять
 
+executable - исполняемый
+
 generate - генерировать
 
 guide - руководство
