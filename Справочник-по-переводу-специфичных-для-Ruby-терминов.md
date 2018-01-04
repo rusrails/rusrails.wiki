@@ -40,6 +40,8 @@ environment - окружение/среда
 
 eval / evaluate - вычислять
 
+execute - выполнять
+
 generate - генерировать
 
 guide - руководство
