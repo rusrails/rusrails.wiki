@@ -56,7 +56,7 @@ feed readers - агрегаторы новостей
 
 fingerprint - метка
 
-(full) domain model - модель предметной области
+(full) domain model - модель предметной области, но [доменный объект](https://ru.wikipedia.org/wiki/Доменный_объект)
 
 fully qualified name - полностью ограниченное имя
 
