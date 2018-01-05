@@ -70,6 +70,8 @@ in place - модифицируя на месте (или вообще проп�
 
 in place of - вместо
 
+indirection - косвенная адресация
+
 inline - встроенный
 
 input control - элемента управления input
