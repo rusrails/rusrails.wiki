@@ -88,7 +88,7 @@ log - лог
 
 long-running - долговременный
 
-mapping - сопоставление, если речь идет не о ORM
+mapping - сопоставление, если речь идет не о [ORM](https://ru.wikipedia.org/wiki/ORM)
 
 markup - разметка
 
