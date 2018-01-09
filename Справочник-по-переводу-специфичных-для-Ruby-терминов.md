@@ -147,6 +147,8 @@ test suite - тестовый набор
 
 third-party - сторонний
 
+transform - преобразовывать
+
 volatile - волатильный
 
 written signed - переписываемые подписанные
