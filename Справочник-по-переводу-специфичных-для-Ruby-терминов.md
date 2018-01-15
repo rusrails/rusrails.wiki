@@ -92,9 +92,13 @@ log - лог
 
 long-running - долговременный
 
+major - главный
+
 mapping - сопоставление, если речь идет не о [ORM](https://ru.wikipedia.org/wiki/ORM)
 
 markup - разметка
+
+minor - второстепенные
 
 mixing erb - вкрапление erb
 
