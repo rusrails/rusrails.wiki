@@ -12,6 +12,8 @@ associations - связи/ассоциации
 
 attachment - прикрепленный файл
 
+background - фоновый режим
+
 blocking - блокирующий
 
 boot - загружать
