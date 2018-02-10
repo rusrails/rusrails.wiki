@@ -34,7 +34,7 @@ details - часть разметки
 
 digest -  дайджест
 
-directory - директория
+directory - каталог
 
 dispatch - направлять
 
