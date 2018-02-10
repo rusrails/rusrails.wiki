@@ -1,5 +1,7 @@
 acquire - приобретать
 
+alias - псевдоним
+
 all-cache - кэширующий
 
 asset pipeline - файлопровод
