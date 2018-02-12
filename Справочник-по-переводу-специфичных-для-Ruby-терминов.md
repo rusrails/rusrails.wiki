@@ -117,6 +117,8 @@ occur - происходить
 
 predicate - предикат
 
+previewer - просмотрщик
+
 pull request - пул-реквест
 
 qualified name - ограниченное имя
