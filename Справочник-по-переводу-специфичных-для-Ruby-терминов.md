@@ -117,7 +117,7 @@ occur - происходить
 
 predicate - предикат
 
-previewer - просмотрщик
+previewer - предпросмотрщик
 
 pull request - пул-реквест
 
