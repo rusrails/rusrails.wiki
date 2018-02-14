@@ -117,6 +117,8 @@ occur - происходить
 
 payload - полезная нагрузка
 
+placement - место размещения
+
 predicate - предикат
 
 previewer - предпросмотрщик
