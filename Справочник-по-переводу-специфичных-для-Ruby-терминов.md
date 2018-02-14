@@ -115,6 +115,8 @@ nested - вложенный
 
 occur - происходить
 
+payload - полезная нагрузка
+
 predicate - предикат
 
 previewer - предпросмотрщик
