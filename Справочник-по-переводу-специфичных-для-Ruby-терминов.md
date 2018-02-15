@@ -42,6 +42,8 @@ dispatch - направлять
 
 dumped by - выгруженный в
 
+email - письмо
+
 enclosing (view) - внешняя (вьюха)
 
 environment - окружение/среда
