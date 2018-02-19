@@ -117,6 +117,8 @@ nested - вложенный
 
 occur - происходить
 
+parallelizer - распараллеливатель
+
 payload - полезная нагрузка
 
 predicate - предикат
