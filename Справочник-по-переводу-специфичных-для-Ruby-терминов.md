@@ -1,3 +1,13 @@
+## Table of Contents
+
+- [A, B, C, D, E, F, G, H](#a-h)
+- [I, J, K, L, M, N, O, P, Q](#i-q)
+- [R, S, T, U, V, W, X, Y, Z](#r-z)
+
+
+
+### A-H
+
 acquire - приобретать
 
 alias - псевдоним
@@ -76,6 +86,10 @@ helper:
 
 hook - хук
 
+
+
+### I-Q
+
 in place - модифицируя на месте (или вообще пропустить перевод этого выражения)
 
 in place of - вместо
@@ -130,6 +144,10 @@ previewer - предпросмотрщик
 pull request - пул-реквест
 
 qualified name - ограниченное имя
+
+
+
+### R-Z
 
 range - интервал
 
