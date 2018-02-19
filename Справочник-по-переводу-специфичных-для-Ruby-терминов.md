@@ -119,6 +119,8 @@ occur - происходить
 
 payload - полезная нагрузка
 
+process - обрабатывать
+
 predicate - предикат
 
 previewer - предпросмотрщик
