@@ -16,6 +16,8 @@ attachment - прикрепленный файл
 
 background - фоновый режим
 
+back up - поддержка
+
 blocking - блокирующий
 
 boot - загружать
