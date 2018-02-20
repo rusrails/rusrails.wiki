@@ -28,6 +28,8 @@ background - фоновый режим
 
 back up - поддержка
 
+basic - базовый
+
 blocking - блокирующий
 
 boot - загружать
@@ -116,6 +118,8 @@ log - лог
 
 long-running - долговременный
 
+main - основной
+
 major - главный
 
 mapping - сопоставление, если речь идет не о [ORM](https://ru.wikipedia.org/wiki/ORM)
@@ -140,6 +144,8 @@ payload - полезная нагрузка
 predicate - предикат
 
 previewer - предпросмотрщик
+
+proper - надлежащий
 
 pull request - пул-реквест
 
