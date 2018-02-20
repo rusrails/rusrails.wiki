@@ -52,6 +52,8 @@ details - часть разметки
 
 digest -  дайджест
 
+direct(ly) - напрямую
+
 directory - каталог
 
 dispatch - направлять
@@ -69,6 +71,8 @@ eval / evaluate - вычислять
 execute - выполнять
 
 executable - исполняемый
+
+explicit(ly) - явно
 
 generate - генерировать
 
