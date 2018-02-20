@@ -40,6 +40,8 @@ built-in - встроенный
 
 chunks - кусочки
 
+correct - правильный
+
 create - создавать
 
 custom - собственный (но: custom handling - ручное управление)
