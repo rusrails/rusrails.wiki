@@ -143,6 +143,8 @@ nested - вложенный
 
 occur - происходить
 
+parallelize - распараллелить
+
 parallelizer - распараллеливатель
 
 payload - полезная нагрузка
