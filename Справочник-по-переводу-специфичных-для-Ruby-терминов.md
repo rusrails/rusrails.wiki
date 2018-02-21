@@ -58,8 +58,6 @@ directory - каталог
 
 dispatch - направлять
 
-distribute / distribution - дистрибуция
-
 dumped by - выгруженный в
 
 email - письмо
