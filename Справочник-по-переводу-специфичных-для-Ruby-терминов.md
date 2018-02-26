@@ -36,6 +36,8 @@ blocking - блокирующий
 
 boot - загружать
 
+bug - программная ошибка
+
 builder - билдер
 
 built-in - встроенный
@@ -46,9 +48,15 @@ correct - правильный
 
 create - создавать
 
+credentials - учетные данные
+
 custom - собственный (но: custom handling - ручное управление)
 
 date bits - единицы измерения даты
+
+delete - удалить
+
+destroy - уничтожить
 
 details - часть разметки
 
@@ -79,6 +87,8 @@ explicit(ly) - явно
 generate - генерировать
 
 guide - руководство
+
+feature - отличительная особенность
 
 (JSON) feed - (JSON) [новостная] лента.
 
@@ -140,12 +150,16 @@ minor - второстепенные
 
 mixing erb - вкрапление erb
 
+modify - вносить изменение
+
 namespace/scope - пространство имен
 (Если в одном тексте встречается и namespace, и scope, то scope - это область видимости)
 
 nested - вложенный
 
 occur - происходить
+
+output - вывод результата
 
 parallelize - распараллелить
 
@@ -169,7 +183,11 @@ qualified name - ограниченное имя
 
 range - интервал
 
+regular - регулярный / обычный
+
 relationship - отношение
+
+remove - убрать
 
 resource - ресурс
 
@@ -210,6 +228,8 @@ thumbnail - миниатюра
 transform - преобразовывать
 
 upgrade - апгрейд (но! также можно применять выражение "произвести апгрейд")
+
+view - вьюха
 
 volatile - волатильный
 
