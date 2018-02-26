@@ -28,6 +28,8 @@ background - фоновый режим
 
 back up - поддержка
 
+backport - портировать
+
 basic - базовый
 
 blocking - блокирующий
