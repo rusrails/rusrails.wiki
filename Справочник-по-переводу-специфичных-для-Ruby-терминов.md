@@ -108,6 +108,8 @@ inline - встроенный
 
 input control - элемента управления input
 
+issue - проблема
+
 job - задание
 
 layout - макет
