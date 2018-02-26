@@ -169,6 +169,8 @@ payload - полезная нагрузка
 
 predicate - предикат
 
+preview - превью
+
 previewer - предпросмотрщик
 
 proper - надлежащий
