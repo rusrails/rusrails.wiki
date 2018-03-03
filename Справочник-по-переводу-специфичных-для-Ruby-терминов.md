@@ -48,6 +48,8 @@ correct - правильный
 
 create - создавать
 
+creator - метод создания
+
 credentials - учетные данные
 
 custom - собственный (но: custom handling - ручное управление)
