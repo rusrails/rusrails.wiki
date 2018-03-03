@@ -94,6 +94,8 @@ feature - отличительная особенность
 
 feed readers - агрегаторы новостей
 
+finder - метод поиска
+
 fingerprint - метка
 
 (full) domain model - модель предметной области, но [доменный объект](https://ru.wikipedia.org/wiki/Доменный_объект)
