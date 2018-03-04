@@ -224,6 +224,8 @@ signature - сигнатура
 
 source - источник
 
+specified - заданный
+
 task - задача
 
 test case - тестовый случай
