@@ -76,6 +76,8 @@ email - письмо
 
 enclosing (view) - внешняя (вьюха)
 
+enumerable - перечисления
+
 environment - окружение/среда
 
 eval / evaluate - вычислять
