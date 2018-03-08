@@ -206,7 +206,7 @@ resource - ресурс
 
 response - отклик
 
-router - роутер
+router - маршрутизатор
 
 route - маршрут
 
