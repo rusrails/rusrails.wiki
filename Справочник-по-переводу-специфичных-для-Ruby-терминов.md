@@ -72,7 +72,7 @@ dispatch - направлять
 
 dumped by - выгруженный в
 
-email - письмо
+email - электронная почта
 
 enclosing (view) - внешняя (вьюха)
 
@@ -147,6 +147,8 @@ log - лог
 long-running - долговременный
 
 low-level - низкоуровневый
+
+mailer - рассыльщик
 
 main - основной
 
