@@ -86,7 +86,7 @@ execute - выполнять
 
 executable - исполняемый
 
-explicit(ly) - явно
+explicitly - явно
 
 generate - генерировать
 
