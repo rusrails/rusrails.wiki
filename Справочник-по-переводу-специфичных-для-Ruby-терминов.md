@@ -32,6 +32,8 @@ backport - портировать
 
 basic - базовый
 
+batches of records - пакетом записей
+
 blocking - блокирующий
 
 boot - загружать
