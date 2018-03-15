@@ -212,8 +212,6 @@ qualified name - ограниченное имя
 
 range - интервал
 
-raw - необработанный
-
 regular - регулярный / обычный
 
 relationship - отношение
