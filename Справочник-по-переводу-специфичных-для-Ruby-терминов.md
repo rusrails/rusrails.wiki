@@ -164,6 +164,8 @@ main - основной
 
 major - главный
 
+malicious - вредоносный
+
 mapping - сопоставление, если речь идет не о [ORM](https://ru.wikipedia.org/wiki/ORM)
 
 markup - разметка
