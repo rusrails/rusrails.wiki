@@ -42,6 +42,8 @@ builder - билдер
 
 built-in - встроенный
 
+bulk - массовый
+
 chunks - кусочки
 
 correct - правильный
