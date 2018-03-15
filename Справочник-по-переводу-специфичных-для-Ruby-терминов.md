@@ -116,6 +116,8 @@ helper:
 
 high-level - высокоуровневый
 
+honor - учитывать
+
 hook - хук
 
 
