@@ -48,6 +48,10 @@ bulk - массовый
 
 chunks - кусочки
 
+content - содержимое
+
+context - контекст
+
 correct - правильный
 
 create - создавать
