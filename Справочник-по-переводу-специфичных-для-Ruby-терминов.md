@@ -166,7 +166,9 @@ main - основной
 
 major - главный
 
-malicious - вредоносный
+malicious code - вредоносный код
+
+malicious user - злонамеренный пользователь
 
 mapping - сопоставление, если речь идет не о [ORM](https://ru.wikipedia.org/wiki/ORM)
 
