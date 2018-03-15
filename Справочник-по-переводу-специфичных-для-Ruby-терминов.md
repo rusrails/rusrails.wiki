@@ -248,6 +248,8 @@ test suite - тестовый набор
 
 third-party - сторонний
 
+timestamp - временные метки
+
 thumbnail - миниатюра
 
 top-level - верхнеуровневый
