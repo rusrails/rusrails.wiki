@@ -14,8 +14,6 @@ alias - псевдоним
 
 all-cache - кэширующий
 
-attacker's site - сайт атакующего
-
 asset pipeline - файлопровод
 
 asset - ассет
