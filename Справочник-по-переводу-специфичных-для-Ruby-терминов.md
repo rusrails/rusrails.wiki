@@ -90,9 +90,13 @@ environment - окружение/среда
 
 eval / evaluate - вычислять
 
+eviction - вытеснение
+
 execute - выполнять
 
 executable - исполняемый
+
+expiration - истечение срока действия
 
 explicitly - явно
 
