@@ -223,6 +223,8 @@ parallelizer - распараллеливатель
 
 payload - полезная нагрузка
 
+permission - право
+
 persisted - персистентный
 
 predicate - предикат
