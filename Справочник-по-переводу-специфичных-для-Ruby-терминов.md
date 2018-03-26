@@ -100,6 +100,8 @@ enumerable - перечисления
 
 environment - окружение/среда
 
+establish - создание
+
 eval / evaluate - вычислять
 
 eviction - вытеснение
