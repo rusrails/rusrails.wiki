@@ -243,6 +243,8 @@ persisted - персистентный
 
 placeholder - местозаполнитель
 
+placement - место размещения
+
 predicate - предикат
 
 preview - превью
