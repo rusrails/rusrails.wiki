@@ -10,6 +10,8 @@
 
 ### A-E
 
+accessor == акцессор
+
 acquire - приобретать
 
 alias - псевдоним
@@ -30,13 +32,15 @@ background - фоновый режим
 
 back up - поддержка
 
-backport - портировать
+backport - бэкпорт, бэкпортирование
 
 basic - базовый
 
 batches of records - пакетом записей
 
 bind - связать
+
+binstubs - бинстабы
 
 blocking - блокирующий
 
@@ -79,6 +83,8 @@ delete - удалить
 destroy - уничтожить
 
 details - часть разметки
+
+diff - дифф
 
 digest -  дайджест
 
@@ -205,7 +211,11 @@ mixing erb - вкрапление erb
 
 modify - вносить изменение
 
+monitor - наблюдение (реже "отслеживаются"), monitoring - мониторинг
+
 mounted - монтированный
+
+mutator - мутатор
 
 namespace - пространство имен (если в одном тексте встречается и namespace, и scope, то scope - это область видимости)
 
@@ -230,6 +240,8 @@ payload - полезная нагрузка
 permission - право
 
 persisted - персистентный
+
+placeholder - местозаполнитель
 
 predicate - предикат
 
@@ -288,6 +300,8 @@ specified - заданный
 store - хранить
 
 string - строка. Не путать с "line" (строчка)
+
+squashing - склеивание
 
 task - задача
 
