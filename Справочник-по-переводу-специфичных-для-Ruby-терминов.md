@@ -313,9 +313,13 @@ test suite - тестовый набор
 
 third-party - сторонний
 
-timestamp - временные метки
+thread - тред
+
+threaded code - шитый код
 
 thumbnail - миниатюра
+
+timestamp - временные метки
 
 top-level - верхнеуровневый
 
