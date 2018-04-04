@@ -301,6 +301,8 @@ source - источник
 
 specified - заданный
 
+status bar - строка состояния
+
 store - хранить
 
 string - строка. Не путать с "line" (строчка)
