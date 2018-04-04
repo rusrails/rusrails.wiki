@@ -149,6 +149,8 @@ helper:
 
 high-level - высокоуровневый
 
+hijacking - угон
+
 honor - учитывать
 
 hook - хук
