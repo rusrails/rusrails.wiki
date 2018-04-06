@@ -10,7 +10,7 @@
 
 ### A-E
 
-accessor == акцессор
+accessor - акцессор
 
 acquire - приобретать
 
