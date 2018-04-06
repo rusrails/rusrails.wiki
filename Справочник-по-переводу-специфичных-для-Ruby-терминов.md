@@ -1,14 +1,15 @@
 ## Table of Contents
 
-- [A, B, C, D, E](#a-e)
-- [F, G, H, I, J](#f-j)
-- [K, L, M, N, O](#k-o)
-- [P, Q, R, S, T](#p-t)
-- [U, V, W, X, Y, Z](#u-z)
+- [A, B, C](#a-c)
+- [D, E, F](#d-f)
+- [G, H, I, J, K, L](#g-l)
+- [M, N, O, P](#m-p)
+- [Q, R, S](#q-s)
+- [T, U, V, W, X, Y, Z](#t-z)
 
 
 
-### A-E
+### A-C
 
 accessor - акцессор
 
@@ -78,6 +79,11 @@ credentials - учетные данные
 
 custom - собственный (но: custom handling - ручное управление)
 
+
+
+
+### D-F
+
 date bits - единицы измерения даты
 
 delete - удалить
@@ -122,11 +128,6 @@ expiration - истечение срока действия
 
 explicitly - явно
 
-
-
-
-### F-J
-
 feature - особенность
 
 (JSON) feed - (JSON) [новостная] лента.
@@ -140,6 +141,11 @@ fingerprint - метка
 (full) domain model - модель предметной области, но [доменный объект](https://ru.wikipedia.org/wiki/Доменный_объект)
 
 fully qualified name - полностью ограниченное имя
+
+
+
+
+### G-L
 
 generate - генерировать
 
@@ -171,12 +177,6 @@ issue - проблема
 
 job - задание
 
-
-
-
-
-### K-O
-
 layout - макет
 
 line - строчка, когда поясняется код. Не путать с "string" (строка)
@@ -192,6 +192,11 @@ log - лог
 long-running - долговременный
 
 low-level - низкоуровневый
+
+
+
+
+### M-P
 
 mailer - рассыльщик
 
@@ -237,10 +242,6 @@ option - опция / пункт списка (если речь идет о т�
 
 output - вывод результата
 
-
-
-### P-T
-
 parallelize - распараллелить
 
 parallelizer - распараллеливатель
@@ -264,6 +265,11 @@ previewer - предпросмотрщик
 proper - надлежащий
 
 pull request - пул-реквест
+
+
+
+
+### Q-S
 
 qualified name - ограниченное имя
 
@@ -321,6 +327,11 @@ string - строка. Не путать с "line" (строчка)
 
 squashing - склеивание
 
+
+
+
+### T-Z
+
 task - задача
 
 test case - тестовый случай
@@ -342,9 +353,6 @@ top-level - верхнеуровневый
 transform - преобразовывать
 
 traverse - обход (обходятся)
-
-
-### U-Z
 
 upgrade - апгрейд (но! также можно применять выражение "произвести апгрейд")
 
