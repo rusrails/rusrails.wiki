@@ -325,6 +325,8 @@ signature - сигнатура
 
 source - источник
 
+source control (as known version control) system - система управления версиями
+
 specified - заданный
 
 status bar - строка состояния
