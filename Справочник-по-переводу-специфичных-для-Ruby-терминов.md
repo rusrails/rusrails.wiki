@@ -140,6 +140,8 @@ finder - метод поиска
 
 fingerprint - метка
 
+force - навязывание
+
 (full) domain model - модель предметной области, но [доменный объект](https://ru.wikipedia.org/wiki/Доменный_объект)
 
 fully qualified name - полностью ограниченное имя
