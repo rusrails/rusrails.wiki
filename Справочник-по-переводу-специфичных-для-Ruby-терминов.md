@@ -102,7 +102,11 @@ direct(ly) - напрямую
 
 directory - каталог
 
+discarding - отбрасывание
+
 dispatch - направлять
+
+drop - сбрасывание (в контексте drag-and-drop)
 
 dump - выгрузка
 
